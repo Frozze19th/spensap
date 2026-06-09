@@ -65,6 +65,7 @@ Route::post('/adduserproses',[UserController::class,'adduserproses'])->name('tam
     Route::post('/updateberita',[BeritaController::class,'updateberita'])->name('upberita')->middleware('isAdmin');
     //Hapus berita yang dipilih
     Route::get('/deleteberita/{id}',[BeritaController::class,'hapusberita'])->name('hapusberita')->middleware('isAdmin');
+   
 //Siswa
     //Tata Tertib
     Route::get('/tatatertib', function () {
@@ -80,8 +81,14 @@ Route::post('/adduserproses',[UserController::class,'adduserproses'])->name('tam
     Route::get('/deletekelas/{id}',[KelasController::class,'hapuskelas'])->name('hapuskelas')->middleware('isAdmin');
     //Daftar
     Route::get('/daftarsiswa',[KelasController::class,'showkelas'])->name('daftarsiswa');
-    //Nilai
-
+     //Halaman Nilai/Rapor
+    Route::get('/nilai', function () {
+        return view('siswa/nilai');
+    })->name('rapor');
+    //SPMB
+    Route::get('/siswabaru', function () {
+        return view('siswa/spmb');
+    })->name('siswabaru');
     //OSIS
     Route::get('/osis',[DocsController::class,'showorganosis'])->name('osis');
 //Galeri

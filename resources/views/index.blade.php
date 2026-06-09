@@ -27,10 +27,10 @@
             <a class="link-underline link-underline-opacity-0" href="detailberita/{{$b->id}}">
             <div class="card">
                 @isset($b->gambar)
-                <img class="img-fluid card-img-top" style="height: 250px;" src="{{asset('berita/gambar/'.$b->gambar)}}">
+                <img class="img object-fit-cover card-img-top" style="height: 250px;" src="{{asset('berita/gambar/'.$b->gambar)}}">
                 @endisset
                 @empty($b->gambar)
-                <img class="img-fluid card-img-top" style="height: 250px;" src="https://cdn.bootstrapstudio.io/placeholders/1400x800.png">
+                <img class="img object-fit-cover card-img-top" style="height: 250px;" src="https://cdn.bootstrapstudio.io/placeholders/1400x800.png">
                 @endempty
                 <div class="card-body p-4">
                     <h4 class="text-primary">{{$b->judul}}</h4>
@@ -60,19 +60,19 @@
         <div class="card mb-3">
             <div class="card-body">
             <p><strong>Kelas IX (9)</strong></p>
-                <iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vTg9eGF79gWMDL_z9UodS7tfqvPnaOaML0Xhpw5VuCJCyh6WdGJI1xZwXU57COR2khgzSfeJH8dBXEZ/pubhtml?widget=true&amp;headers=false" width="100%" style="border:none;overflow:hidden;height:500px;"></iframe>
+                <iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vTg9eGF79gWMDL_z9UodS7tfqvPnaOaML0Xhpw5VuCJCyh6WdGJI1xZwXU57COR2khgzSfeJH8dBXEZ/pubhtml?widget=true&amp;headers=false" width="100%" style="border:none;overflow:hidden;height:500px;" loading="lazy"></iframe>
             </div>
         </div>
         <div class="card mb-3">
             <div class="card-body">
             <p><strong>Kelas VIII (8)</strong></p>
-                <iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vTg9eGF79gWMDL_z9UodS7tfqvPnaOaML0Xhpw5VuCJCyh6WdGJI1xZwXU57COR2khgzSfeJH8dBXEZ/pubhtml?widget=true&amp;headers=false" width="100%" style="border:none;overflow:hidden;height:500px;"></iframe>
+                <iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vTg9eGF79gWMDL_z9UodS7tfqvPnaOaML0Xhpw5VuCJCyh6WdGJI1xZwXU57COR2khgzSfeJH8dBXEZ/pubhtml?widget=true&amp;headers=false" width="100%" style="border:none;overflow:hidden;height:500px;" loading="lazy"></iframe>
             </div>
         </div>
         <div class="card mb-3">
             <div class="card-body">
             <p><strong>kelas VII (7)</strong></p>
-                <iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vTg9eGF79gWMDL_z9UodS7tfqvPnaOaML0Xhpw5VuCJCyh6WdGJI1xZwXU57COR2khgzSfeJH8dBXEZ/pubhtml?widget=true&amp;headers=false" width="100%" style="border:none;overflow:hidden;height:500px;"></iframe>
+                <iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vTg9eGF79gWMDL_z9UodS7tfqvPnaOaML0Xhpw5VuCJCyh6WdGJI1xZwXU57COR2khgzSfeJH8dBXEZ/pubhtml?widget=true&amp;headers=false" width="100%" style="border:none;overflow:hidden;height:500px;" loading="lazy"></iframe>
             </div>
         </div>
         <p class="text-end"><a href="{{route('daftarsiswa')}}">Lihat Daftar Siswa >></a></p>
@@ -84,7 +84,7 @@
             <div class="card-body">
                 <p hidden readonly>{{$g->id}}</p>
                 <h1>{{$g->judul}}</h1>
-                <iframe src="https://drive.google.com/embeddedfolderview?id={{$g->link}}#grid" width="100%" style="border:none;overflow:hidden;height:500px;" allow="clipboard-write; encrypted-media; web-share"></iframe>
+                <iframe src="https://drive.google.com/embeddedfolderview?id={{$g->link}}#grid" width="100%" style="border:none;overflow:hidden;height:500px;" allow="clipboard-write; encrypted-media; web-share" loading="lazy"></iframe>
             </div>
         </div>
         @endforeach

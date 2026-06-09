@@ -25,7 +25,7 @@
                 @endif
                 <br>
                 <br>
-                <iframe src="https://drive.google.com/embeddedfolderview?id={{$g->link}}#grid" width="100%" height="402" style="border:none;overflow:hidden" allow="clipboard-write; encrypted-media; web-share"></iframe>
+                <iframe src="https://drive.google.com/embeddedfolderview?id={{$g->link}}#grid" width="100%" height="402" style="border:none;overflow:hidden" allow="clipboard-write; encrypted-media; web-share" loading="lazy"></iframe>
             </div>
             @endforeach
         </div>
@@ -35,7 +35,7 @@
             <div class="col-md-6 border" style="text-align: center;">
                 <h1>Facebook</h1>
                 <!-- Line bawah ini silahkan diganti semua kalau ingin mengganti link -->
-                <iframe src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fspensap&tabs=timeline&width=500&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true&appId" width="100%" height="402" style="border:none;overflow:hidden" allow="clipboard-write;encrypted-media;web-share"></iframe>
+                <iframe src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fspensap&tabs=timeline&width=500&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true&appId" width="100%" height="500" style="border:none;overflow:hidden" allow="clipboard-write;encrypted-media;web-share" loading="lazy"></iframe>
             </div>
             <div class="col-md-6 border" style="text-align: center;">
                 <h1>Instagram</h1>

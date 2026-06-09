@@ -18,10 +18,10 @@
             <a class="link-underline link-underline-opacity-0" href="detailberita/{{$berita->id}}">
             <div class="card">
                 @isset($berita->gambar)
-                <img class="img-fluid card-img-top" style="height: 250px;" src="{{asset('berita/gambar/'.$berita->gambar)}}">
+                <img class="img-fluid object-fit-cover card-img-top" style="height: 250px;" src="{{asset('berita/gambar/'.$berita->gambar)}}">
                 @endisset
                 @empty($berita->gambar)
-                <img class="img-fluid card-img-top" style="height: 250px;" src="https://cdn.bootstrapstudio.io/placeholders/1400x800.png">
+                <img class="img-fluid object-fit-cover card-img-top" style="height: 250px;" src="https://cdn.bootstrapstudio.io/placeholders/1400x800.png">
                 @endempty
                 <div class="card-body p-4">
                     <h4 class="text-primary">{{$berita->judul}}</h4>

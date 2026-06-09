@@ -55,8 +55,8 @@
                         <div class="dropdown-menu bg-light">
                             <a class="dropdown-item" href="{{route('tatib')}}">Tata Tertib</a>
                             <a class="dropdown-item" href="{{route('daftarsiswa')}}">Daftar Siswa</a>
-                            <a class="dropdown-item disabled" href="{{route('home')}}">Nilai</a> 
-                            <a class="dropdown-item disabled" href="{{route('home')}}">SPMB</a>                               
+                            <a class="dropdown-item" href="{{route('rapor')}}">Nilai</a> 
+                            <a class="dropdown-item disabled" href="{{route('siswabaru')}}">SPMB</a>                               
                             <a class="dropdown-item" href="{{route('osis')}}">Kepengurusan OSIS</a>
                         </div>
                     </li>
